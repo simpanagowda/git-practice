@@ -1,0 +1,19 @@
+# Git Notes
+
+Git is a distributed version control system used to track changes in files.
+
+## Basic Git Commands
+
+git status - Shows the current state of the working directory.
+
+git add - Adds changes to the staging area.
+
+git commit - Saves staged changes in Git history.
+
+git log - Shows the commit history.
+
+git diff - Shows changes that have not been staged.
+
+git restore - Restores a file to a previous state.
+
+git reset - Moves HEAD to another commit and can change the staging area or working directory.
