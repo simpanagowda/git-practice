@@ -1,0 +1,10 @@
+# DevOps Notes
+
+DevOps combines development and operations practices to improve software delivery and reliability.
+
+## Benefits
+
+- Faster software delivery
+- Automation
+- Better collaboration
+- Continuous integration and deployment
