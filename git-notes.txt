@@ -17,3 +17,9 @@ git diff - Shows changes that have not been staged.
 git restore - Restores a file to a previous state.
 
 git reset - Moves HEAD to another commit and can change the staging area or working directory.
+
+## Git Diff
+
+git diff shows the changes made to files that have not been staged.
+
+git diff HEAD compares all changes with the latest commit.
